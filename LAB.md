@@ -70,6 +70,8 @@ cd devops-lab-conventional-commits
 ./setup.sh
 ```
 
+Run it **without** `sudo`.
+
 It creates a Clippy repository with a realistic history in `sandbox/clippy` (ignored by Git: it is your playground). It ends by listing the unreleased commits:
 
 ```text
