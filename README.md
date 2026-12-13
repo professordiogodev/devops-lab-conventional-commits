@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Git and bash in your Ubuntu environment |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=65aae16a" width="300" alt="Commit messages becoming a changelog and a version number"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=ab096270" width="300" alt="Commit messages becoming a changelog and a version number"></p>
 
 Every release, someone reads 200 commits by hand to write the release notes, and still nobody can say whether the release is a patch, a minor or a major. The notes the product owner sees look like this:
 
